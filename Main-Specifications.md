@@ -1,4 +1,4 @@
-Samsung Exynos 7420
+# Samsung Exynos 7420
 CPU Architecture: Exynos7 ARMv8 (AARCH64)
 Core layout: 4x A53 cores (up to 1.5GHz), 4x A57 cores (up to 2.1GHz)
 Max supported memory: 4GB DDR4-3200
