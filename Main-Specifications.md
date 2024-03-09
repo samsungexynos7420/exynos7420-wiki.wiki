@@ -24,5 +24,6 @@ Used in:
 - Samsung Galaxy S6 Edge
 - Samsung Galaxy S6 Edge+
 - Samsung Galaxy Note5
+- Samsung Galaxy A8 (2016)
 - Meizu PRO 5
 - MV7420
