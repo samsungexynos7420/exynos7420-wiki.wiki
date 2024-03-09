@@ -1,0 +1,4 @@
+- Old Linux Kernel 3.10
+- Old blobs from Nougat or Oreo
+- Outdated drivers
+- Blending incapable VPP units (VG0 and VG1)
