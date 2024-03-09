@@ -10,9 +10,9 @@
 Other features:
 2 display interfaces: MIPI and HDMI  
 8 VPPs (Video Post Processors): 4 (3 usable by internal decon) G units, 2 VG units (no alpha blending), 2 VGR units  
-5 MPPs  
+5 MPPs (Media Post Processors)   
 ISP  
-MFC V8 (Supports 4K30 H/W en/decoding)   
+MFC (Multi Format Codec) Version 8.0 (Supports 4K30 H/W en/decoding)   
 
 Misc Information:
 Uses Shannon 333 external modem    
